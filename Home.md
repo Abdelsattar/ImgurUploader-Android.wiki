@@ -16,6 +16,7 @@ now the lib can be used with only these three lines
         ImgurAPI imgurAPI = new ImgurAPI(this);
         imgurAPI.init("your IMGR_CLIENT_ID"," your IMGR_CLIENT_SECRT");
         // get your image as byteArray
+
         imgurAPI.uploadImage(byteArray);`
 
 just you will do that and implement our listener  `UploadImageListener`
