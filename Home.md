@@ -13,6 +13,7 @@ when you start with this lib you need only 2 thing  Client_id and secret_id and 
 now the lib can be used with only these three lines 
 
 `
+    
         ImgurAPI imgurAPI = new ImgurAPI(this);
 
         imgurAPI.init("your IMGR_CLIENT_ID"," your IMGR_CLIENT_SECRT");
@@ -22,14 +23,21 @@ now the lib can be used with only these three lines
 
 just you will do that and implement our listener  `UploadImageListener`
 this will make you override 
-` @Override
+` 
+  @Override
     public void ImgurResponse(boolean status, Image result) {
+
         if (status) {
+
           // success do what you want
+
         } else {
-          // failure you can't do anyything :\ 
+
+          // failure you can't do anyything :\
+ 
         }
-    }`
+    }
+`
 
 that is it in really simple way to be done only in less than 3 min and 14 sec
 hope you enjoy coding as am i =D =D 
