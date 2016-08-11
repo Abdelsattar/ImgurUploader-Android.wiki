@@ -23,8 +23,8 @@ now the lib can be used with only these three lines
 
 just you will do that and implement our listener  `UploadImageListener`
 this will make you override 
-` 
 
+` 
   @Override
     public void ImgurResponse(boolean status, Image result) {
 
