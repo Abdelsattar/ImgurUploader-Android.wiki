@@ -24,21 +24,20 @@ now the lib can be used with only these three lines
 just you will do that and implement our listener  `UploadImageListener`
 this will make you override 
 
-` 
-  @Override
-    public void ImgurResponse(boolean status, Image result) {
+`  @Override`
+    `public void ImgurResponse(boolean status, Image result) {`
 
-        if (status) {
+        `if (status) {`
 
-          // success do what you want
+          `// success do what you want`
 
-        } else {
+        `} else {`
 
-          // failure you can't do anyything :\
+          `// failure you can't do anyything :\`
  
-        }
-    }
-`
+        `}`
+    `}`
+
 
 that is it in really simple way to be done only in less than 3 min and 14 sec
 hope you enjoy coding as am i =D =D 
